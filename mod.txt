@@ -1,0 +1,58 @@
+{
+	"name" : "Hostage Commander",
+	"description" : "WIP / TEST BUILD. Tactical hostage command system: squads, formations, roles, auto-management, trade policies.",
+	"author" : "YALOKGAR",
+	"version" : "1.0.0",
+	"blt_version" : 2,
+	"hooks" : [
+		{ "hook_id" : "lib/entry", "script_path" : "lua/hostage_commander.lua" },
+		{ "hook_id" : "lib/units/contourext", "script_path" : "hooks/contourext.lua" },
+		{ "hook_id" : "lib/managers/group_ai_states/groupaistatebase", "script_path" : "hooks/groupaistatebase.lua" },
+		{ "hook_id" : "lib/managers/trademanager", "script_path" : "hooks/trademanager.lua" },
+		{ "hook_id" : "lib/units/beings/player/playerdamage", "script_path" : "hooks/playerdamage.lua" }
+	],
+	"keybinds" : [
+		{
+			"keybind_id" : "hostage_commander_menu",
+			"script_path" : "lua/keybind_open_menu.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Hostage Commander: Menu",
+			"description" : "Open hostage command menu",
+			"localized" : false
+		},
+		{
+			"keybind_id" : "hostage_commander_cycle_role",
+			"script_path" : "lua/keybind_cycle_role.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Hostage Commander: Cycle Role (Target)",
+			"description" : "Cycle role for the hostage you are interacting with",
+			"localized" : false
+		},
+		{
+			"keybind_id" : "hostage_commander_cycle_squad",
+			"script_path" : "lua/keybind_cycle_squad.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Hostage Commander: Cycle Squad (Target)",
+			"description" : "Cycle squad for the hostage you are interacting with",
+			"localized" : false
+		},
+		{
+			"keybind_id" : "hostage_commander_cycle_trade_policy",
+			"script_path" : "lua/keybind_cycle_trade_policy.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Hostage Commander: Cycle Trade Policy (Target)",
+			"description" : "Cycle trade policy for the hostage you are interacting with",
+			"localized" : false
+		}
+	]
+}
+
+
